@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.7
-      - run: unzip "GameTimerOnly (1).zip"
+      - run: unzip *.zip
       - run: cd GameTimerOnly && gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
